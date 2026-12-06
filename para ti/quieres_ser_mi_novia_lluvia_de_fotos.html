@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quieres ser mi novia? ❤️</title>
+    <!-- Tailwind CSS para diseño responsivo y utilidades -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fuentes románticas y llamativas de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@700;900&family=Poppins:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* Configuración general y fondo rojo con estampado de rosas */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            font-family: 'Poppins', sans-serif;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Fondo rojo carmesí profundo con estampado de rosas rojas detallado */
+        .rose-pattern-bg {
+            background-color: #7a0010;
+            background-image:
+                radial-gradient(circle at center, rgba(225, 29, 72, 0.38) 0%, rgba(76, 5, 25, 0.94) 100%),
+                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23ff4d6d' stroke-width='1.5' stroke-opacity='0.32'%3E%3C!-- Rosa Principal 1 --%3E%3Cpath d='M35 35 c-6-10 6-20 12-10 c6-10 18 0 12 10 c10 6 0 18-12 12 c-12 6-22-6-12-12 Z' fill='%23ff1e42' fill-opacity='0.15'/%3E%3Cpath d='M41 33 c0-5 7-5 7 0 c0 5-7 5-7 0 Z' fill='%23ff758f' fill-opacity='0.2'/%3E%3Cpath d='M28 38 c-8 8 3 22 19 20 c16 2 27-12 19-20'/%3E%3Cpath d='M25 29 c-5-12 12-22 22-14 c10-8 27 2 22 14'/%3E%3C!-- Hojas Rosa 1 --%3E%3Cpath d='M24 50 c-10 3-12 12-2 12 c5 0 7-6 2-12 Z' fill='%23ff8fa3' fill-opacity='0.12'/%3E%3Cpath d='M68 50 c10 3 12 12 2 12 c-5 0-7-6-2-12 Z' fill='%23ff8fa3' fill-opacity='0.12'/%3E%3C!-- Rosa Principal 2 (Desplazada) --%3E%3Cpath d='M105 105 c-6-10 6-20 12-10 c6-10 18 0 12 10 c10 6 0 18-12 12 c-12 6-22-6-12-12 Z' fill='%23ff1e42' fill-opacity='0.15'/%3E%3Cpath d='M111 103 c0-5 7-5 7 0 c0 5-7 5-7 0 Z' fill='%23ff758f' fill-opacity='0.2'/%3E%3Cpath d='M98 108 c-8 8 3 22 19 20 c16 2 27-12 19-20'/%3E%3Cpath d='M95 99 c-5-12 12-22 22-14 c10-8 27 2 22 14'/%3E%3C!-- Hojas Rosa 2 --%3E%3Cpath d='M94 120 c-10 3-12 12-2 12 c5 0 7-6 2-12 Z' fill='%23ff8fa3' fill-opacity='0.12'/%3E%3Cpath d='M138 120 c10 3 12 12 2 12 c-5 0-7-6-2-12 Z' fill='%23ff8fa3' fill-opacity='0.12'/%3E%3C!-- Pétalos y destellos --%3E%3Cpath d='M105 32 c4-4 10 0 6 6 c-4 4-10 0-6-6 Z' fill='%23ffb3c1' fill-opacity='0.18'/%3E%3Cpath d='M35 105 c4-4 10 0 6 6 c-4 4-10 0-6-6 Z' fill='%23ffb3c1' fill-opacity='0.18'/%3E%3Ccircle cx='82' cy='25' r='1.8' fill='%23ffd6de' fill-opacity='0.35'/%3E%3Ccircle cx='25' cy='82' r='1.8' fill='%23ffd6de' fill-opacity='0.35'/%3E%3C/g%3E%3C/svg%3E");
+            background-size: cover, 140px 140px;
+            animation: movePattern 36s linear infinite;
+        }
+
+        @keyframes movePattern {
+            0% { background-position: 0 0, 0 0; }
+            100% { background-position: 0 0, 280px 280px; }
+        }
+
+        /* Texto en 3D con extrusión multicapa, brillo metálico y flotación suave */
+        .text-3d {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transform: perspective(650px) rotateX(11deg);
+            text-shadow:
+                0 1px 0 #ffe5ec,
+                0 2px 0 #ffc2d1,
+                0 3px 0 #ffb3c6,
+                0 4px 0 #ff8fab,
+                0 5px 0 #fb6f92,
+                0 6px 0 #e01e5a,
+                0 7px 0 #b51748,
+                0 8px 0 #800f2f,
+                0 9px 0 #590d22,
+                0 10px 0 #3b0514,
+                0 16px 30px rgba(0, 0, 0, 0.8),
+                0 0 40px rgba(255, 77, 109, 0.9);
+            animation: floatText 3.4s ease-in-out infinite;
+        }
+
+        @keyframes floatText {
+            0%, 100% {
+                transform: perspective(650px) rotateX(11deg) translateY(0px);
+            }
+            50% {
+                transform: perspective(650px) rotateX(15deg) translateY(-9px);
+            }
+        }
+
+        /* Corazón gigante 3D brillante con latido realista */
+        .heart-wrapper {
+            filter: drop-shadow(0 22px 32px rgba(0, 0, 0, 0.7)) drop-shadow(0 0 42px rgba(255, 30, 86, 0.85));
+            animation: heartbeat 1.25s infinite ease-in-out;
+            transition: transform 0.3s ease;
+        }
+
+        .heart-wrapper:hover {
+            transform: scale(1.08);
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            14% { transform: scale(1.15); }
+            28% { transform: scale(1.03); }
+            42% { transform: scale(1.19); }
+            70% { transform: scale(1); }
+            100% { transform: scale(1); }
+        }
+
+        /* Botones estilo 3D interactivos */
+        .btn-yes {
+            background: linear-gradient(145deg, #2ecc71, #219653);
+            box-shadow: 0 6px 0 #145a32, 0 14px 25px rgba(0, 0, 0, 0.5), 0 0 20px rgba(46, 204, 113, 0.45);
+            transition: all 0.22s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .btn-yes:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 9px 0 #145a32, 0 18px 30px rgba(46, 204, 113, 0.65);
+        }
+        .btn-yes:active {
+            transform: translateY(4px);
+            box-shadow: 0 2px 0 #145a32, 0 5px 10px rgba(0, 0, 0, 0.4);
+        }
+
+        .btn-no {
+            background: linear-gradient(145deg, #ff4d6d, #c9184a);
+            box-shadow: 0 6px 0 #800f2f, 0 12px 22px rgba(0, 0, 0, 0.5);
+            transition: left 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), top 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), transform 0.2s ease;
+            z-index: 40;
+        }
+
+        /* ==================== LLUVIA DE FOTOS DESDE ARRIBA ==================== */
+        #photo-rain-layer {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 25;
+            transition: z-index 0.3s ease;
+        }
+
+        #photo-rain-layer.celebration-mode {
+            z-index: 45;
+        }
+
+        .falling-photo-card {
+            position: fixed;
+            top: -190px;
+            background: #fff8fa;
+            padding: 7px 7px 22px 7px;
+            border-radius: 10px;
+            box-shadow:
+                0 14px 28px rgba(0, 0, 0, 0.55),
+                0 0 18px rgba(255, 143, 171, 0.35);
+            border: 1px solid rgba(255, 255, 255, 0.85);
+            pointer-events: none;
+            will-change: transform, opacity;
+            animation: photoFallDown linear forwards;
+        }
+
+        .falling-photo-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+        }
+
+        .falling-photo-caption {
+            position: absolute;
+            bottom: 4px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-family: 'Great Vibes', cursive;
+            font-size: 15px;
+            color: #9d0208;
+            line-height: 1;
+            pointer-events: none;
+        }
+
+        @keyframes photoFallDown {
+            0% {
+                transform: translate3d(0, -180px, 0) rotate(var(--rot-start)) scale(0.86);
+                opacity: 0;
+            }
+            10% {
+                opacity: var(--photo-opacity, 0.92);
+            }
+            50% {
+                transform: translate3d(var(--sway-x, 22px), 50vh, 0) rotate(var(--rot-mid)) scale(1);
+            }
+            88% {
+                opacity: var(--photo-opacity, 0.92);
+            }
+            100% {
+                transform: translate3d(calc(var(--sway-x, 22px) * -0.5), calc(100vh + 220px), 0) rotate(var(--rot-end)) scale(0.95);
+                opacity: 0;
+            }
+        }
+
+        /* Pantalla de celebración con efecto Ken Burns en las 3 fotos de fondo */
+        .bg-photo-slide {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transform: scale(1.12) translate(0, 0);
+            transition: opacity 1.6s ease-in-out, transform 7s ease-out;
+        }
+        .bg-photo-slide.active {
+            opacity: 1;
+            transform: scale(1.0) translate(-1%, -1%);
+        }
+
+        /* Partículas de corazones y destellos flotantes */
+        .floating-heart {
+            position: fixed;
+            bottom: -50px;
+            pointer-events: none;
+            z-index: 60;
+            animation: floatUp linear forwards;
+        }
+
+        /* Destellos y fuegos artificiales románticos */
+        .sparkle-particle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 65;
+            border-radius: 9999px;
+            animation: sparkleBurst 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes sparkleBurst {
+            0% {
+                transform: translate(0, 0) scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: translate(var(--tx), var(--ty)) scale(0);
+                opacity: 0;
+            }
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) rotate(0deg) scale(0.8);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-115vh) rotate(360deg) scale(1.35);
+                opacity: 0;
+            }
+        }
+
+        /* Animación de ecualizador para el reproductor de música */
+        .eq-bar {
+            width: 3px;
+            background-color: #ff8fab;
+            border-radius: 999px;
+            animation: eqPulse 0.8s ease-in-out infinite alternate;
+        }
+        .eq-bar:nth-child(2) { animation-delay: 0.2s; }
+        .eq-bar:nth-child(3) { animation-delay: 0.4s; }
+        .eq-paused .eq-bar {
+            animation: none;
+            height: 4px !important;
+        }
+        @keyframes eqPulse {
+            0% { height: 4px; }
+            100% { height: 14px; }
+        }
+
+        .script-font {
+            font-family: 'Great Vibes', cursive;
+        }
+    </style>
+</head>
+<body class="rose-pattern-bg relative flex items-center justify-center min-h-screen text-white">
+
+    <!-- ==================== ELEMENTO DE AUDIO LOCAL (CARPETA musica/) ==================== -->
+    <audio id="bg-music-audio" preload="auto"></audio>
+
+    <!-- ==================== CAPA DE LLUVIA DE FOTOS DESDE ARRIBA ==================== -->
+    <div id="photo-rain-layer" aria-hidden="true"></div>
+
+    <!-- ==================== BARRA SUPERIOR: ÚNICO BOTÓN ON / OFF DE MÚSICA ==================== -->
+    <header class="fixed top-4 right-4 z-50">
+        <button id="music-toggle-btn" onclick="toggleMusic()" class="flex items-center gap-2.5 bg-black/55 hover:bg-black/75 backdrop-blur-md px-4 py-2 rounded-full border border-white/25 shadow-xl text-xs sm:text-sm font-extrabold tracking-wider text-white hover:text-pink-200 transition-all cursor-pointer active:scale-95" title="Encender o apagar música">
+            <div id="eq-indicator" class="flex items-end gap-0.5 h-3.5 eq-paused">
+                <span class="eq-bar"></span>
+                <span class="eq-bar"></span>
+                <span class="eq-bar"></span>
+            </div>
+            <span>🎵</span>
+            <span id="music-status-text">OFF</span>
+        </button>
+    </header>
+
+    <!-- ==================== PANTALLA 1: PREGUNTA PRINCIPAL ==================== -->
+    <main id="proposal-screen" class="relative z-30 flex flex-col items-center justify-center w-full max-w-4xl px-4 py-6 text-center transition-opacity duration-700">
+
+        <!-- Corazón grande muy bonito centrado con efecto 3D y brillo -->
+        <div class="heart-wrapper mb-4 sm:mb-6 cursor-pointer" onclick="handleHeartClick()" title="Toca el corazón para enviar amor ❤️">
+            <svg class="w-44 h-44 sm:w-60 sm:h-60 md:w-72 md:h-72 mx-auto" viewBox="0 0 200 185" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <radialGradient id="heart3DGrad" cx="35%" cy="30%" r="70%">
+                        <stop offset="0%" stop-color="#ffb3c6"/>
+                        <stop offset="25%" stop-color="#ff1e56"/>
+                        <stop offset="70%" stop-color="#b80028"/>
+                        <stop offset="100%" stop-color="#590012"/>
+                    </radialGradient>
+                    <linearGradient id="glossGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+                        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+                    </linearGradient>
+                </defs>
+                <!-- Cuerpo principal del corazón -->
+                <path d="M100 176C100 176 14 122 14 58C14 30 36 10 62 10C79 10 93 19 100 32C107 19 121 10 138 10C164 10 186 30 186 58C186 122 100 176 100 176Z" fill="url(#heart3DGrad)" stroke="#ffccd5" stroke-width="2.5"/>
+                <!-- Reflejo superior izquierdo para volumen 3D -->
+                <ellipse cx="56" cy="44" rx="22" ry="12" transform="rotate(-32 56 44)" fill="url(#glossGrad)"/>
+                <circle cx="38" cy="64" r="5" fill="#ffffff" fill-opacity="0.6"/>
+                <!-- Destello sutil en el borde derecho -->
+                <path d="M168 48C172 65 162 92 135 122" stroke="#ff8fa3" stroke-width="3" stroke-linecap="round" stroke-opacity="0.55"/>
+            </svg>
+        </div>
+
+        <!-- Texto principal en 3D -->
+        <h1 class="text-3d text-3xl sm:text-5xl md:text-6xl lg:text-7xl leading-tight mb-3 px-2">
+            ¿QUIERES SER MI NOVIA?
+        </h1>
+
+        <!-- Subtítulo dinámico que cambia cuando intenta darle clic al NO -->
+        <p id="sub-message" class="text-pink-100 text-base sm:text-xl font-medium mb-8 sm:mb-10 drop-shadow-md min-h-[28px] transition-all duration-300">
+            Eres lo más bonito que me ha pasado en la vida ❤️
+        </p>
+
+        <!-- Contenedor de botones SÍ y NO -->
+        <div class="flex flex-wrap items-center justify-center gap-6 sm:gap-10 w-full min-h-[84px]">
+            <!-- Botón SÍ -->
+            <button id="yes-btn" onclick="acceptProposal()" class="btn-yes text-white font-extrabold text-xl sm:text-2xl px-10 py-4 rounded-2xl cursor-pointer tracking-wider flex items-center gap-2 z-30">
+                <span>¡SÍ!</span>
+                <span>💖</span>
+            </button>
+
+            <!-- Botón NO (se moverá por toda la pantalla al hacer clic o intentar tocarlo) -->
+            <button id="no-btn" onclick="moveNoButton(event)" class="btn-no text-white font-bold text-xl sm:text-2xl px-9 py-4 rounded-2xl cursor-pointer tracking-wider">
+                NO 💔
+            </button>
+        </div>
+    </main>
+
+    <!-- ==================== PANTALLA 2: CELEBRACIÓN Y 3 FOTOS DE FONDO ==================== -->
+    <section id="celebration-screen" class="fixed inset-0 z-40 hidden opacity-0 transition-opacity duration-1000">
+
+        <!-- Contenedor de las 3 fotos de fondo en pantalla completa -->
+        <!-- Carga automáticamente desde la subcarpeta: fotos/foto1.jpg, fotos/foto2.jpg y fotos/foto3.jpg (con respaldo en la raíz y vista previa) -->
+        <div id="photos-background-container" class="absolute inset-0 w-full h-full bg-black">
+            <!-- Foto 1 -->
+            <img id="photo-1"
+                 src="fotos/foto1.jpg"
+                 onerror="handlePhotoFallback(this, 'foto1.jpg', 'thumb-1', 'https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=1600&q=80')"
+                 alt="Nuestra Foto 1"
+                 class="bg-photo-slide active">
+            <!-- Foto 2 -->
+            <img id="photo-2"
+                 src="fotos/foto2.jpg"
+                 onerror="handlePhotoFallback(this, 'foto2.jpg', 'thumb-2', 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1600&q=80')"
+                 alt="Nuestra Foto 2"
+                 class="bg-photo-slide">
+            <!-- Foto 3 -->
+            <img id="photo-3"
+                 src="fotos/foto3.jpg"
+                 onerror="handlePhotoFallback(this, 'foto3.jpg', 'thumb-3', 'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1600&q=80')"
+                 alt="Nuestra Foto 3"
+                 class="bg-photo-slide">
+
+            <!-- Capa oscura suave para que el texto y las miniaturas resalten con elegancia -->
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-black/55"></div>
+        </div>
+
+        <!-- Contenido central sobre las 3 fotos de fondo -->
+        <div class="relative z-50 flex flex-col items-center justify-between h-full w-full px-4 pt-16 pb-6 sm:pt-20 sm:pb-10 text-center pointer-events-none">
+
+            <!-- Título romántico superior -->
+            <div class="mt-2 sm:mt-4 max-w-3xl">
+                <h2 class="text-3d text-3xl sm:text-5xl md:text-6xl mb-3">
+                    ¡SABÍA QUE DIRÍAS QUE SÍ!
+                </h2>
+                <p class="script-font text-4xl sm:text-6xl text-pink-200 drop-shadow-[0_4px_12px_rgba(0,0,0,0.95)]">
+                    Prometo hacerte la mujer más feliz del mundo ❤️
+                </p>
+            </div>
+
+            <!-- Panel inferior con miniaturas de las 3 fotos -->
+            <div class="flex flex-col items-center mb-2 w-full max-w-xl pointer-events-auto">
+                <!-- Miniaturas interactivas de las 3 fotos -->
+                <div class="flex items-center justify-center gap-3 sm:gap-5 bg-white/15 backdrop-blur-md p-2.5 sm:p-3 rounded-2xl border border-white/25 shadow-2xl">
+                    <button onclick="selectSlide(0)" class="thumb-btn relative w-20 h-14 sm:w-28 sm:h-20 rounded-xl overflow-hidden border-2 border-pink-400 transition-transform hover:scale-105 cursor-pointer">
+                        <img id="thumb-1" src="fotos/foto1.jpg" class="w-full h-full object-cover" alt="Miniatura 1">
+                    </button>
+                    <button onclick="selectSlide(1)" class="thumb-btn relative w-20 h-14 sm:w-28 sm:h-20 rounded-xl overflow-hidden border-2 border-transparent opacity-75 transition-transform hover:scale-105 cursor-pointer">
+                        <img id="thumb-2" src="fotos/foto2.jpg" class="w-full h-full object-cover" alt="Miniatura 2">
+                    </button>
+                    <button onclick="selectSlide(2)" class="thumb-btn relative w-20 h-14 sm:w-28 sm:h-20 rounded-xl overflow-hidden border-2 border-transparent opacity-75 transition-transform hover:scale-105 cursor-pointer">
+                        <img id="thumb-3" src="fotos/foto3.jpg" class="w-full h-full object-cover" alt="Miniatura 3">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // ==================== VARIABLES DE ESTADO ====================
+        let noClickCount = 0;
+        let yesScale = 1;
+        let currentSlide = 0;
+        let slideInterval = null;
+        let heartRainInterval = null;
+        let fireworksInterval = null;
+        let photoRainInterval = null;
+        let isCelebrationActive = false;
+
+        // ==================== CONFIGURACIÓN DE FOTOS PARA LA LLUVIA ====================
+        // Puedes agregar más objetos aquí si agregas más fotos (ej. fotos/foto4.jpg)
+        const rainPhotosData = [
+            {
+                src: 'fotos/foto1.jpg',
+                rootFallback: 'foto1.jpg',
+                previewFallback: 'https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=900&q=80',
+                caption: 'Mi amor ❤️'
+            },
+            {
+                src: 'fotos/foto2.jpg',
+                rootFallback: 'foto2.jpg',
+                previewFallback: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80',
+                caption: 'Juntos 💖'
+            },
+            {
+                src: 'fotos/foto3.jpg',
+                rootFallback: 'foto3.jpg',
+                previewFallback: 'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=80',
+                caption: 'Por siempre 🌹'
+            }
+        ];
+
+        // ==================== LISTA DE CANCIONES EN LA CARPETA "musica/" ====================
+        let playlist = [
+            { title: "Canción 1", src: "musica/cancion1.mp3", fallback: "musica/cancion.mp3" },
+            { title: "Canción 2", src: "musica/cancion2.mp3", fallback: "cancion2.mp3" },
+            { title: "Canción 3", src: "musica/cancion3.mp3", fallback: "cancion3.mp3" }
+        ];
+        let currentSongIndex = 0;
+
+        // Estado de música (soporta carpeta musica/ + melodía Web Audio como respaldo)
+        let isMusicPlaying = false;
+        let usingSynthFallback = false;
+        let triedCurrentFallback = false;
+        let audioCtx = null;
+        let synthInterval = null;
+        let noteIndex = 0;
+
+        const bgAudio = document.getElementById('bg-music-audio');
+
+        // Cargar la primera canción por defecto al iniciar
+        loadSong(0, false);
+
+        // Cuando una canción termina, avanza automáticamente a la siguiente de la carpeta musica/
+        bgAudio.addEventListener('ended', () => {
+            nextSong();
+        });
+
+        // Manejo inteligente si un archivo de la lista no existe en la carpeta musica/
+        bgAudio.addEventListener('error', () => {
+            const currentTrack = playlist[currentSongIndex];
+            if (!triedCurrentFallback && currentTrack && currentTrack.fallback) {
+                triedCurrentFallback = true;
+                bgAudio.src = currentTrack.fallback;
+                if (isMusicPlaying) {
+                    bgAudio.play().catch(() => startSynthMelody());
+                }
+            } else if (isMusicPlaying) {
+                startSynthMelody();
+            }
+        });
+
+        /**
+         * Carga una canción de la playlist por su índice
+         */
+        function loadSong(index, autoPlay = true) {
+            currentSongIndex = (index + playlist.length) % playlist.length;
+            triedCurrentFallback = false;
+            usingSynthFallback = false;
+
+            const track = playlist[currentSongIndex];
+            bgAudio.src = track.src;
+
+            if (autoPlay) {
+                stopSynthOnly();
+                bgAudio.volume = 0.65;
+                bgAudio.play().then(() => {
+                    isMusicPlaying = true;
+                    updateMusicUI(true);
+                }).catch(() => {});
+            } else {
+                updateMusicUI(false);
+            }
+        }
+
+        /**
+         * Avanza automáticamente a la siguiente canción de la carpeta musica/
+         */
+        function nextSong() {
+            loadSong(currentSongIndex + 1, true);
+        }
+
+        /**
+         * Respaldo en cascada para las fotos:
+         * 1) fotos/fotoX.jpg -> 2) fotoX.jpg en raíz -> 3) vista previa romántica
+         */
+        function handlePhotoFallback(imgElement, rootFilename, thumbId, previewFallbackUrl) {
+            const thumb = thumbId ? document.getElementById(thumbId) : null;
+            if (!imgElement.dataset.triedRoot) {
+                imgElement.dataset.triedRoot = 'true';
+                imgElement.src = rootFilename;
+                if (thumb) thumb.src = rootFilename;
+            } else {
+                imgElement.onerror = null;
+                imgElement.src = previewFallbackUrl;
+                if (thumb) thumb.src = previewFallbackUrl;
+            }
+        }
+
+        // Melodía romántica estilo cajita de música / piano suave (fallback automático)
+        const romanticMelody = [
+            { freq: 523.25, dur: 0.45 },
+            { freq: 659.25, dur: 0.45 },
+            { freq: 783.99, dur: 0.45 },
+            { freq: 1046.50, dur: 0.9 },
+            { freq: 987.77, dur: 0.45 },
+            { freq: 783.99, dur: 0.45 },
+            { freq: 659.25, dur: 0.9 },
+            { freq: 587.33, dur: 0.45 },
+            { freq: 698.46, dur: 0.45 },
+            { freq: 880.00, dur: 0.45 },
+            { freq: 987.77, dur: 0.9 },
+            { freq: 880.00, dur: 0.45 },
+            { freq: 783.99, dur: 0.45 },
+            { freq: 659.25, dur: 1.0 }
+        ];
+
+        function startMusic() {
+            if (isMusicPlaying) return;
+
+            const track = playlist[currentSongIndex];
+            if (!bgAudio.src) {
+                bgAudio.src = track.src;
+            }
+
+            bgAudio.volume = 0.65;
+            bgAudio.play().then(() => {
+                isMusicPlaying = true;
+                usingSynthFallback = false;
+                updateMusicUI(true);
+            }).catch(() => {
+                startSynthMelody();
+            });
+        }
+
+        function stopSynthOnly() {
+            if (synthInterval) {
+                clearInterval(synthInterval);
+                synthInterval = null;
+            }
+            usingSynthFallback = false;
+        }
+
+        function startSynthMelody() {
+            try {
+                if (!audioCtx) {
+                    const AudioContext = window.AudioContext || window.webkitAudioContext;
+                    audioCtx = new AudioContext();
+                }
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+
+                isMusicPlaying = true;
+                usingSynthFallback = true;
+                updateMusicUI(true);
+
+                const playNextNote = () => {
+                    if (!isMusicPlaying || !usingSynthFallback) return;
+                    const note = romanticMelody[noteIndex % romanticMelody.length];
+                    noteIndex++;
+
+                    const now = audioCtx.currentTime;
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(note.freq, now);
+
+                    gain.gain.setValueAtTime(0.001, now);
+                    gain.gain.exponentialRampToValueAtTime(0.11, now + 0.06);
+                    gain.gain.exponentialRampToValueAtTime(0.0008, now + note.dur * 1.4);
+
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+
+                    osc.start(now);
+                    osc.stop(now + note.dur * 1.45);
+                };
+
+                playNextNote();
+                if (synthInterval) clearInterval(synthInterval);
+                synthInterval = setInterval(playNextNote, 580);
+            } catch (e) {
+                console.warn('Audio no soportado:', e);
+            }
+        }
+
+        function stopMusic() {
+            isMusicPlaying = false;
+            bgAudio.pause();
+            stopSynthOnly();
+            updateMusicUI(false);
+        }
+
+        function toggleMusic() {
+            if (isMusicPlaying) {
+                stopMusic();
+            } else {
+                startMusic();
+            }
+        }
+
+        function updateMusicUI(playing) {
+            const eq = document.getElementById('eq-indicator');
+            const text = document.getElementById('music-status-text');
+            const btn = document.getElementById('music-toggle-btn');
+
+            if (playing) {
+                eq.classList.remove('eq-paused');
+                text.textContent = 'ON';
+                btn.classList.add('border-pink-400/70', 'bg-rose-950/75');
+                btn.classList.remove('border-white/25', 'bg-black/55');
+            } else {
+                eq.classList.add('eq-paused');
+                text.textContent = 'OFF';
+                btn.classList.remove('border-pink-400/70', 'bg-rose-950/75');
+                btn.classList.add('border-white/25', 'bg-black/55');
+            }
+        }
+
+        document.addEventListener('pointerdown', function autoStartOnFirstTouch() {
+            if (!isMusicPlaying) {
+                startMusic();
+            }
+            document.removeEventListener('pointerdown', autoStartOnFirstTouch);
+        }, { once: true });
+
+        // ==================== LLUVIA DE FOTOS DESDE ARRIBA ====================
+        let photoQueueIndex = 0;
+
+        /**
+         * Crea una tarjeta de foto cayendo desde la parte superior de la pantalla
+         * con rotación, balanceo horizontal y respaldo automático de ruta.
+         */
+        function createFallingPhoto() {
+            const rainLayer = document.getElementById('photo-rain-layer');
+            if (!rainLayer) return;
+
+            const photoItem = rainPhotosData[photoQueueIndex % rainPhotosData.length];
+            photoQueueIndex++;
+
+            const card = document.createElement('div');
+            card.className = 'falling-photo-card';
+
+            // Tamaño adaptable según pantalla y modo (normal vs celebración)
+            const isMobile = window.innerWidth < 640;
+            const baseWidth = isCelebrationActive
+                ? (isMobile ? Math.random() * 24 + 84 : Math.random() * 38 + 115)
+                : (isMobile ? Math.random() * 20 + 74 : Math.random() * 32 + 98);
+            const photoHeight = Math.round(baseWidth * 0.88);
+
+            card.style.width = `${baseWidth}px`;
+            card.style.height = `${photoHeight + 24}px`;
+
+            // Posición horizontal aleatoria evitando bordes extremos
+            const maxLeftPct = Math.max(4, 92 - (baseWidth / window.innerWidth) * 100);
+            const leftPct = Math.random() * maxLeftPct + 2;
+            card.style.left = `${leftPct}vw`;
+
+            // Duración de caída y ángulos de rotación / balanceo
+            const duration = isCelebrationActive
+                ? (Math.random() * 2.4 + 4.2)
+                : (Math.random() * 3.2 + 5.8);
+            const rotStart = (Math.random() * 28 - 14).toFixed(1) + 'deg';
+            const rotMid = (Math.random() * 36 - 18).toFixed(1) + 'deg';
+            const rotEnd = (Math.random() * 34 - 17).toFixed(1) + 'deg';
+            const swayX = ((Math.random() > 0.5 ? 1 : -1) * (Math.random() * 35 + 15)).toFixed(0) + 'px';
+            const photoOpacity = isCelebrationActive ? 0.94 : 0.78;
+
+            card.style.animationDuration = `${duration}s`;
+            card.style.setProperty('--rot-start', rotStart);
+            card.style.setProperty('--rot-mid', rotMid);
+            card.style.setProperty('--rot-end', rotEnd);
+            card.style.setProperty('--sway-x', swayX);
+            card.style.setProperty('--photo-opacity', photoOpacity);
+
+            // Contenedor de imagen interno
+            const imgFrame = document.createElement('div');
+            imgFrame.style.width = '100%';
+            imgFrame.style.height = `${photoHeight}px`;
+            imgFrame.style.overflow = 'hidden';
+            imgFrame.style.borderRadius = '6px';
+
+            const img = document.createElement('img');
+            img.src = photoItem.src;
+            img.alt = photoItem.caption;
+            img.onerror = function () {
+                handlePhotoFallback(img, photoItem.rootFallback, null, photoItem.previewFallback);
+            };
+
+            const caption = document.createElement('span');
+            caption.className = 'falling-photo-caption';
+            caption.textContent = photoItem.caption;
+
+            imgFrame.appendChild(img);
+            card.appendChild(imgFrame);
+            card.appendChild(caption);
+            rainLayer.appendChild(card);
+
+            setTimeout(() => {
+                card.remove();
+            }, duration * 1000 + 200);
+        }
+
+        /**
+         * Inicia o reajusta la lluvia de fotos con una cadencia específica (en ms)
+         */
+        function startPhotoRain(intervalMs = 1350, initialBurst = 4) {
+            if (photoRainInterval) {
+                clearInterval(photoRainInterval);
+                photoRainInterval = null;
+            }
+
+            for (let i = 0; i < initialBurst; i++) {
+                setTimeout(createFallingPhoto, i * 320);
+            }
+
+            photoRainInterval = setInterval(createFallingPhoto, intervalMs);
+        }
+
+        // Iniciar lluvia de fotos suave desde arriba al cargar la página
+        window.addEventListener('DOMContentLoaded', () => {
+            startPhotoRain(1450, 4);
+        });
+
+        // ==================== LÓGICA DE BOTONES Y CELEBRACIÓN ====================
+        const persuasiveMessages = [
+            "¿Segura? Piénsalo bien... 🥺",
+            "¡Ups! Ese botón se resbala 😜",
+            "¡Casi! Pero el destino dice que SÍ ❤️",
+            "No te escapes, sabes que quieres 😘",
+            "¡Error 404: Opción NO disponible! 🌹",
+            "Mira qué bonito se ve el botón verde 👉💚",
+            "¡Inténtalo de nuevo, no me rindo! 😍",
+            "Ya dale al SÍ, ¡vamos a ser muy felices! 🥰"
+        ];
+
+        function moveNoButton(event) {
+            if (event) event.preventDefault();
+            if (!isMusicPlaying) startMusic();
+
+            const noBtn = document.getElementById('no-btn');
+            const yesBtn = document.getElementById('yes-btn');
+            const subMsg = document.getElementById('sub-message');
+
+            noBtn.style.position = 'fixed';
+
+            const viewportWidth = window.innerWidth;
+            const viewportHeight = window.innerHeight;
+            const btnRect = noBtn.getBoundingClientRect();
+            const margin = 24;
+            const topSafeMargin = 70;
+
+            const maxX = Math.max(margin, viewportWidth - btnRect.width - margin);
+            const maxY = Math.max(topSafeMargin, viewportHeight - btnRect.height - margin);
+
+            let randomX, randomY;
+            let attempts = 0;
+            do {
+                randomX = Math.floor(Math.random() * (maxX - margin + 1)) + margin;
+                randomY = Math.floor(Math.random() * (maxY - topSafeMargin + 1)) + topSafeMargin;
+                attempts++;
+            } while (
+                Math.hypot(randomX - btnRect.left, randomY - btnRect.top) < 110 &&
+                attempts < 12
+            );
+
+            noBtn.style.left = `${randomX}px`;
+            noBtn.style.top = `${randomY}px`;
+
+            subMsg.textContent = persuasiveMessages[noClickCount % persuasiveMessages.length];
+            noClickCount++;
+
+            if (yesScale < 1.7) {
+                yesScale += 0.08;
+                yesBtn.style.transform = `scale(${yesScale})`;
+            }
+        }
+
+        window.addEventListener('resize', () => {
+            const noBtn = document.getElementById('no-btn');
+            if (noBtn.style.position === 'fixed') {
+                moveNoButton();
+            }
+        });
+
+        function acceptProposal() {
+            if (!isMusicPlaying) startMusic();
+            isCelebrationActive = true;
+
+            const proposalScreen = document.getElementById('proposal-screen');
+            const celebrationScreen = document.getElementById('celebration-screen');
+            const rainLayer = document.getElementById('photo-rain-layer');
+
+            proposalScreen.style.opacity = '0';
+            setTimeout(() => {
+                proposalScreen.classList.add('hidden');
+            }, 600);
+
+            celebrationScreen.classList.remove('hidden');
+            requestAnimationFrame(() => {
+                celebrationScreen.style.opacity = '1';
+            });
+
+            // Intensificar la lluvia de fotos al decir que SÍ
+            if (rainLayer) {
+                rainLayer.classList.add('celebration-mode');
+            }
+            startPhotoRain(720, 7);
+
+            startPhotoSlideshow();
+
+            // Lluvia de corazones
+            for (let i = 0; i < 32; i++) {
+                setTimeout(createFloatingHeart, i * 85);
+            }
+            heartRainInterval = setInterval(createFloatingHeart, 280);
+
+            // Fuegos artificiales y brillos románticos
+            launchRomanticFirework();
+            setTimeout(launchRomanticFirework, 450);
+            fireworksInterval = setInterval(launchRomanticFirework, 1400);
+        }
+
+        function launchRomanticFirework() {
+            const centerX = Math.random() * (window.innerWidth * 0.7) + window.innerWidth * 0.15;
+            const centerY = Math.random() * (window.innerHeight * 0.45) + window.innerHeight * 0.12;
+            const colors = ['#ff4d6d', '#ffb3c6', '#ffd166', '#ffffff', '#ff85a1', '#ffccd5'];
+            const particleCount = 26;
+
+            for (let i = 0; i < particleCount; i++) {
+                const spark = document.createElement('div');
+                spark.className = 'sparkle-particle';
+
+                const angle = (Math.PI * 2 * i) / particleCount + (Math.random() * 0.25);
+                const distance = Math.random() * 110 + 45;
+                const tx = Math.cos(angle) * distance;
+                const ty = Math.sin(angle) * distance;
+                const size = Math.random() * 6 + 4;
+                const color = colors[Math.floor(Math.random() * colors.length)];
+
+                spark.style.left = `${centerX}px`;
+                spark.style.top = `${centerY}px`;
+                spark.style.width = `${size}px`;
+                spark.style.height = `${size}px`;
+                spark.style.backgroundColor = color;
+                spark.style.boxShadow = `0 0 10px ${color}, 0 0 18px ${color}`;
+                spark.style.setProperty('--tx', `${tx}px`);
+                spark.style.setProperty('--ty', `${ty}px`);
+
+                document.body.appendChild(spark);
+                setTimeout(() => spark.remove(), 1200);
+            }
+        }
+
+        function startPhotoSlideshow() {
+            if (slideInterval) clearInterval(slideInterval);
+            slideInterval = setInterval(() => {
+                const next = (currentSlide + 1) % 3;
+                selectSlide(next);
+            }, 4200);
+        }
+
+        function selectSlide(index) {
+            currentSlide = index;
+            const slides = document.querySelectorAll('.bg-photo-slide');
+            const thumbs = document.querySelectorAll('.thumb-btn');
+
+            slides.forEach((slide, i) => {
+                if (i === index) {
+                    slide.classList.add('active');
+                } else {
+                    slide.classList.remove('active');
+                }
+            });
+
+            thumbs.forEach((thumb, i) => {
+                if (i === index) {
+                    thumb.classList.add('border-pink-400', 'scale-105');
+                    thumb.classList.remove('border-transparent', 'opacity-75');
+                } else {
+                    thumb.classList.remove('border-pink-400', 'scale-105');
+                    thumb.classList.add('border-transparent', 'opacity-75');
+                }
+            });
+        }
+
+        function createFloatingHeart() {
+            const heart = document.createElement('div');
+            const emojis = ['❤️', '💖', '💕', '🌹', '💗', '💘'];
+            heart.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+            heart.className = 'floating-heart';
+
+            const size = Math.random() * 24 + 18;
+            const leftPos = Math.random() * 100;
+            const duration = Math.random() * 3 + 3.5;
+
+            heart.style.fontSize = `${size}px`;
+            heart.style.left = `${leftPos}vw`;
+            heart.style.animationDuration = `${duration}s`;
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, duration * 1000);
+        }
+
+        function handleHeartClick() {
+            if (!isMusicPlaying) startMusic();
+            for (let i = 0; i < 12; i++) {
+                setTimeout(createFloatingHeart, i * 55);
+            }
+            createFallingPhoto();
+        }
+    </script>
+</body>
+</html>
